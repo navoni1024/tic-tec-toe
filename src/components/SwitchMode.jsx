@@ -1,4 +1,5 @@
 import styled, {css} from 'styled-components';
+import PropTypes from "prop-types";
 
 const BUTTON_HEIGHT = 40;
 
@@ -49,7 +50,7 @@ const Lable = styled.span`
   color: ${(props) => props.theme.color};
 `
 
-const SwitchMode = ({ lable, isActive, onClick}) => {
+const SwitchMode = ({ isActive, onClick}) => {
     return (
       <StyledSwitch $isActive={isActive} onClick={onClick}>
         <div className="switch-button__thumb">
@@ -57,6 +58,11 @@ const SwitchMode = ({ lable, isActive, onClick}) => {
         </div>
       </StyledSwitch> 
     );
+};
+
+SwitchMode.propTypes = {
+  isActive: PropTypes.bool,
+  onClick: PropTypes.func
 };
 
 export default SwitchMode;

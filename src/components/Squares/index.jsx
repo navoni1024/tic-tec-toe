@@ -1,6 +1,7 @@
 import styled from "styled-components";
 import {PAGE_PADDING, MAX_CONTENT_WIDTH} from "../../constants";
 import Square from "./Square";
+import PropTypes from "prop-types";
 
 const GridContainer = styled("div")`
     width: min(calc(100vw - ${PAGE_PADDING * 2}px), ${MAX_CONTENT_WIDTH - (PAGE_PADDING * 2)}px);
@@ -42,6 +43,12 @@ const Squares = ({winnerSteps, playersStepsMap, handleClickSquare }) => {
             }
         </GridContainer>
     );
+};
+
+Squares.propTypes = {
+  winnerSteps: PropTypes.array,
+  playersStepsMap: PropTypes.object,
+  handleClickSquare: PropTypes.func
 };
 
 export default Squares;

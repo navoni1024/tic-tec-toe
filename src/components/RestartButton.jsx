@@ -1,4 +1,5 @@
 import styled from 'styled-components';
+import PropTypes from "prop-types";
 
 const StyledRestartButton = styled.div`
   font-size: 28px;
@@ -27,6 +28,10 @@ const RestartButton = ({ onClick }) => {
             <span>Restart</span>
         </StyledRestartButton>
     );
+};
+
+RestartButton.propTypes = {
+  onClick: PropTypes.func
 };
 
 export default RestartButton;

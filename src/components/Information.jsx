@@ -56,4 +56,10 @@ const Information = ({ currentPlayerId, winnerId, isGameEndedInTie }) => {
     );
 };
 
+Information.propTypes = {
+  currentPlayerId: PropTypes.number,
+  winnerId: PropTypes.number,
+  isGameEndedInTie: PropTypes.bool
+};
+
 export default Information;
